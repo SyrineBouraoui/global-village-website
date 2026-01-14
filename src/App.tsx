@@ -1,27 +1,32 @@
-import CountBtn from "~/components/count-btn";
-import ReactSVG from "~/assets/react.svg";
-import { Badge } from "~/components/ui/badge";
+import Hero from "./components/Hero";
+import About from "./components/About";
+import Gallery from "./components/Gallery";
+import Objectives from "./components/Objectives";
+import LastEditionStats from "./components/LastEditionStats";
+import Partners from "./components/Partners";
+import Venue from "./components/Venue";
+import NextYearStats from "./components/NextYearStats";
+import ClosingCTA from "./components/ClosingCTA";
+import VideoSection from "./components/VideoSection";
 
-function App() {
+const App: React.FC = () => {
   return (
-    <main className="flex flex-col items-center justify-center h-screen">
-      <div className="flex flex-col items-center gap-y-4">
-        <div className="inline-flex items-center gap-x-4">
-          <img src={ReactSVG} alt="React Logo" className="w-32" />
-          <span className="text-6xl">+</span>
-          <img src={"/vite.svg"} alt="Vite Logo" className="w-32" />
-        </div>
-        <a
-          href="https://ui.shadcn.com"
-          rel="noopener noreferrer nofollow"
-          target="_blank"
-        >
-          <Badge variant="outline">shadcn/ui</Badge>
-        </a>
-        <CountBtn />
-      </div>
-    </main>
+    <>
+      <Hero title="Welcome to GlobalVillage" subtitle="Your community, your world" />     
+     
+      <VideoSection />
+
+      <About />
+      <Gallery />
+      <Objectives />
+      <LastEditionStats />
+      <Partners />
+      <Venue name= 'Movenpick' location= 'soussaa'/>
+      <NextYearStats attendees={500} events={10}/>
+      <ClosingCTA text="Join Now" onClick={() => alert('Clicked!')} />
+
+    </>
   );
-}
+};
 
 export default App;
